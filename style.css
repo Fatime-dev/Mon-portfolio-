@@ -1,0 +1,317 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f9f9f9;
+  color: #003366;
+}
+
+header {
+  background: #004080;
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+
+nav a {
+  margin: 0 10px;
+  color: #fff;
+  text-decoration: none;
+}
+
+main {
+  padding: 40px;
+}
+.section-portfolio {
+  display: flex;               /* aligne texte et photo sur la même ligne */
+  justify-content: space-between;
+  align-items: center;
+  padding: 40px;
+}
+
+.texte-portfolio {
+  width: 50%;                  /* moitié pour le texte */
+}
+
+.photo-droite {
+  width: 40%;                  /* taille de la photo */
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+  object-fit: cover;           /* garde les proportions */
+  margin-left: 20px;           /* espace entre texte et photo */
+}
+.photo-droite {
+  float: right;
+}
+@media (max-width: 768px) {
+  .section-portfolio {
+    flex-direction: column-reverse;
+  }
+}
+.section-portfolio {
+  display: flex;                  /* aligne la bannière et la photo côte à côte */
+  justify-content: space-between;
+  align-items: center;
+  padding: 40px;
+  background-color: #e6f2ff;      /* bleu très clair pour la bannière */
+  border-radius: 10px;
+}
+
+/* Style de la bannière */
+.banniere-texte {
+  width: 55%;
+  background-color: #cce7ff;      /* bleu ciel doux */
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.banniere-texte h1 {
+  color: #003366;
+  font-size: 2em;
+  margin-bottom: 15px;
+}
+
+.banniere-texte p {
+  color: #004080;
+  font-size: 1.2em;
+  line-height: 1.6;
+}
+
+/* Style de la photo */
+.photo-droite {
+  width: 35%;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+  object-fit: cover;
+  margin-left: 20px;
+}
+.a-propos {
+  display: flex;
+  justify-content: center;
+  padding: 50px;
+}
+
+/* Bannière arrondie */
+.banniere-arrondie {
+  display: flex;
+  align-items: center;
+  background-color: #cce7ff;
+  border-radius: 30px;       
+  padding: 30px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+  max-width: 900px;
+}
+
+.photo-profil {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;         
+  object-fit: cover;
+  margin-right: 30px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+.texte-description h2 {
+  margin-bottom: 15px;
+  color: #003366;
+}
+
+.texte-description p {
+  font-size: 1.2em;
+  color: #004080;
+  line-height: 1.6;
+}
+.competences {
+  padding: 60px;
+  text-align: center;
+  background-color: #f9f9f9;
+}
+
+.competences h2 {
+  font-size: 2.5em;
+  margin-bottom: 40px;
+  color: #003366;
+}
+
+.grid-competences {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 cases côte à côte */
+  gap: 20px;
+}
+
+.case {
+  background-color: #cce7ff;   /* bleu ciel doux */
+  padding: 25px;
+  border-radius: 15px;         /* coins arrondis */
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.case:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.3);
+}
+
+.case h3 {
+  margin-bottom: 15px;
+  color: #004080;
+}
+
+.case p {
+  font-size: 1.1em;
+  color: #333;
+}
+.parcours {
+  display: flex;
+  justify-content: center;
+  padding: 60px;
+}
+
+/* Bannière arrondie */
+.banniere-parcours {
+  background-color: #cce7ff;   /* bleu ciel doux */
+  border-radius: 25px;         /* coins arrondis */
+  padding: 40px;
+  max-width: 900px;
+  text-align: center;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+}
+
+.banniere-parcours h2 {
+  font-size: 2.2em;
+  margin-bottom: 20px;
+  color: #003366;
+}
+
+.banniere-parcours p {
+  font-size: 1.2em;
+  color: #004080;
+  line-height: 1.6;
+}
+.projets {
+  padding: 60px;
+  text-align: center;
+  background-color: #f9f9f9;
+}
+
+.projets h2 {
+  font-size: 2.5em;
+  margin-bottom: 40px;
+  color: #003366;
+}
+
+.grid-projets {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2 colonnes */
+  gap: 25px;
+}
+
+.projet {
+  background-color: #cce7ff;   /* bleu ciel doux */
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.projet:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.3);
+}
+
+.projet h3 {
+  margin-bottom: 15px;
+  color: #004080;
+}
+
+.projet p {
+  font-size: 1.1em;
+  color: #333;
+}
+.contact {
+  display: flex;
+  justify-content: center;
+  padding: 60px;
+}
+
+/* Bannière arrondie */
+.banniere-contact {
+  background-color: #cce7ff;   /* bleu ciel doux */
+  border-radius: 25px;
+  padding: 40px;
+  max-width: 700px;
+  width: 100%;
+  text-align: center;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+}
+
+.banniere-contact h2 {
+  font-size: 2.2em;
+  margin-bottom: 15px;
+  color: #003366;
+}
+
+.banniere-contact p {
+  font-size: 1.2em;
+  margin-bottom: 25px;
+  color: #004080;
+}
+
+/* Formulaire */
+.form-contact {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-group {
+  text-align: left;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: #003366;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #aaa;
+  border-radius: 8px;
+  font-size: 1em;
+}
+
+button {
+  background-color: #004080;
+  color: #fff;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1em;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #003366;
+}
+.btn-whatsapp {
+  display: inline-block;
+  margin-top: 25px;
+  background-color: #25D366;   /* vert WhatsApp */
+  color: #fff;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-size: 1.1em;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.btn-whatsapp:hover {
+  background-color: #1ebe5d;
+}
+
+
